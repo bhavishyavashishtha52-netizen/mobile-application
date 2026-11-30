@@ -1,0 +1,4 @@
+Mobile Name: Galaxy S23
+Model Number: SM-S911B
+Brand: Samsung
+Price: 60000
